@@ -11,6 +11,7 @@ All resources verified and relevant as of August 2026.
 | ROS2 Humble Documentation | Official docs | https://docs.ros.org/en/humble/ |
 | RigBetel Labs Batch 47 (Shubham Nandi) | Live cohort course | rigbetellabs.graphy.com |
 | MyEquation ROS2 Nano Degree | Structured program | myequation.in/nano-degree/ROS2 |
+| MyEquation ROS 2 Mini (Demo) | Free intro course | https://learn.myequation.in/course/ROS2MINI-93665 |
 | TortoiseBot GitHub (RigBetel Labs) | Open-source robot | https://github.com/rigbetellabs/tortoisebot |
 | ROS2 for Beginners (Udemy) | Self-paced course | udemy.com — Edouard Renard |
 
